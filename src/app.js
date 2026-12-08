@@ -59,3 +59,5 @@ function configured(config, db) {
     jwtExpiresIn: config.jwtExpiresIn
   };
 }
+
+
